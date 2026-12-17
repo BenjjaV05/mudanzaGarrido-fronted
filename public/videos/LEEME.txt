@@ -1,0 +1,5 @@
+Coloca aqui tus 4 videos con estos nombres exactos:
+  mudanza1.mp4  mudanza2.mp4  mudanza3.mp4  mudanza4.mp4
+Recomendado: formato MP4 (H.264), horizontal, menos de 15 MB cada uno.
+
+
